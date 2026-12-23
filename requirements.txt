@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+alembic
+pandas
+numpy
+yfinance
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt
+apscheduler
+jinja2
+python-multipart
+python-dotenv
