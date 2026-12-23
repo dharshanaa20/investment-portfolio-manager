@@ -46,3 +46,29 @@
 - [x] API routers are displayed
 
 Note: These checks reflect features manually tested during development. They do not replace automated tests.
+
+## Automated Testing Results
+
+Automated tests were performed using pytest and FastAPI TestClient.
+
+**Test command:**
+```bash
+python -m pytest -v
+```
+
+**Results:**
+- Total tests passed: 7
+- Failed tests: 0
+- Test framework: pytest
+- API testing: FastAPI TestClient
+
+**Verified functionality:**
+1. Dashboard availability.
+2. OpenAPI documentation availability.
+3. Portfolio authentication protection.
+4. Stock authentication protection.
+5. Holdings authentication protection.
+6. Transaction authentication protection.
+7. Price alert authentication protection.
+
+All seven automated tests passed successfully.
